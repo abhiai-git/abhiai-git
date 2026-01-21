@@ -37,7 +37,7 @@ I build **production-grade intelligence systems**: multi-agent workflows, tool-a
 ---
 
 ## Tech Stack
-**Languages:** Python, Scala, SQL, Spark, 
+**Languages:** Python, Scala, SQL, Spark
 **LLMs/Agents:** LangGraph, LangChain, NeMo Agent Toolkit  
 **DL:** PyTorch, TensorFlow  
 **Cloud:** AWS (SageMaker, Bedrock, EMR, ECS), GCP, Azure ML  
