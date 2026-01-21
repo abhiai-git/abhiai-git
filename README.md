@@ -21,16 +21,16 @@ I build **production-grade intelligence systems**: multi-agent workflows, tool-a
 ---
 
 ## Featured Projects
-### 🧠 Agent Evaluation & Reliability
+### Agent Evaluation & Reliability
 - **agent_trajectory_evaluation** — Evaluate agent trajectories using judge + ground-truth scoring, telemetry, and reproducible benchmarks.
 
-### 🛠️ Agentic Systems (Autonomy)
+### Agentic Systems (Autonomy)
 - **self-healing-network-agent** — Detect → diagnose → remediate workflows using multi-agent orchestration and tools.
 
-### 🔐 Tooling & Protocols
+### Tooling & Protocols
 - **mcp-sql-server** — Secure MCP server enabling LLMs to query enterprise SQL safely (audit logs + policy controls).
 
-### ⚡ Model Optimization
+### Model Optimization
 - **model-distillation-example** — Teacher→student distillation experiments with latency/cost tradeoff reporting.
 - **model-merging-example** — Practical model merging recipes (MoE-style workflows + evaluation scripts).
 
@@ -55,4 +55,4 @@ I build **production-grade intelligence systems**: multi-agent workflows, tool-a
 
 ## Contact
 If you’re working on **agentic systems**, **GenAI infra**, **LLM optimization**, or **evaluation frameworks**, feel free to reach out:
-📫 abhishekbhardwaj13506@gmail.com
+abhishekbhardwaj13506@gmail.com
